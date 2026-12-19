@@ -6,11 +6,11 @@ BEFORE PUBLISHING
 
 -----------------
 
-1. Confirm README.md uses +31.54% public validation language.
+1. Confirm README.md uses +51.64% public validation language.
 
-2. Confirm index.html uses +31.54% public validation language.
+2. Confirm index.html uses +51.64% public validation language.
 
-3. Confirm product_page_copy.txt uses +31.54% public validation language.
+3. Confirm product_page_copy.txt uses +51.64% public validation language.
 
 4. Confirm the page does not include the sanitized zip.
 
@@ -46,7 +46,7 @@ RECOMMENDED GITHUB DESCRIPTION
 
 ------------------------------
 
-Audited C# / Lean-compatible native engine upgrade package with +31.54% validation result for quantitative research workflows.
+Audited C# / Lean-compatible native engine upgrade package with +51.64% validation result for quantitative research workflows.
 
 RECOMMENDED TOPIC TAGS
 
