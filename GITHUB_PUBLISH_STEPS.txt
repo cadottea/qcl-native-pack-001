@@ -66,15 +66,15 @@ CURRENT PUBLIC CLAIM
 
 --------------------
 
-+31.54% mean native price-level cumulative-return delta across 336 Yahoo symbols on the held-out test split.
++51.64% mean native price-level cumulative return for the NEW15 differential signal across 336 Yahoo symbols on the held-out test split.
 
 Exact value:
 
-0.3154268035110944469576241725
+0.5163650522944162909362596673
 
 Method:
 
-native_event_return_mean_position_sign_equity_curve
+component_identity_aware_mutated_minus_baseline_position_delta_equity_curve
 
 Required caveat:
 
