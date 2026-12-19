@@ -18,25 +18,25 @@ PRIMARY CLAIM
 
 -------------
 
-+31.54% mean native price-level cumulative-return delta.
++51.64% mean native price-level cumulative return for the NEW15 differential signal.
 
 SHORT DESCRIPTION
 
 -----------------
 
-QCL Native Pack 001 is a completed research/evaluation package for C# / Lean-compatible systematic trading research workflows. It contains 15 licensed upgrade components and has an audited +31.54% mean native price-level cumulative-return delta across a 336-symbol Yahoo validation set on the held-out test split.
+QCL Native Pack 001 is a completed research/evaluation package for C# / Lean-compatible systematic trading research workflows. It contains 15 licensed upgrade components and has an audited +51.64% mean native price-level cumulative return for the NEW15 differential signal across a 336-symbol Yahoo validation set on the held-out test split.
 
 VALIDATION METHOD
 
 -----------------
 
-native_event_return_mean_position_sign_equity_curve
+component_identity_aware_mutated_minus_baseline_position_delta_equity_curve
 
 EXACT VALUE
 
 -----------
 
-0.3154268035110944469576241725
+0.5163650522944162909362596673
 
 CTA
 
