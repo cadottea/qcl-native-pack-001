@@ -124,7 +124,7 @@ The full engines, compared directly (a different measurement from the differenti
 | QCL with NEW15 | **+147.78%** | 16.85% | **0.8266** |
 | Baseline QCL | +139.74% | 16.64% | 0.8106 |
 
-QCL with NEW15 beat baseline QCL by **+8.04 percentage points** of mean native cumulative return over 2010–2019, matching the June 2026 run of this decade exactly.
+QCL with NEW15 beat baseline QCL by **+8.04 percentage points** of mean native cumulative return over 2010–2019.
 
 ## Robustness results
 
