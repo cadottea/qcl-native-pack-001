@@ -12,7 +12,7 @@ The discovery engine is **entirely deterministic**. It does not use AI, machine-
 
 Market data entered after generation, at the selection and validation stages. The 15 changes in this package were selected on 2020–2026 QCL / QuantConnect Lean results.
 
-The 15 then held up on data never used to pick them: the 2010–2019 decade and the forward months after the data cutoff (June 5 – December 22, 2026; the changes were frozen June 27, 2026). The generation process never saw market data, and neither validation period played any part in selection.
+The 15 then held up on data never used to pick them: the 2010–2019 decade and the forward months after the data cutoff (June 5 – December 22, 2026; the selection record is dated June 27, 2026). The generation process never saw market data, and neither validation period played any part in selection.
 
 Conceptually, the workflow was:
 
